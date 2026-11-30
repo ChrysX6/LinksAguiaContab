@@ -74,6 +74,7 @@ function toggleTheme() {
 // SEARCH
 // ==============================
 const systemsDB = [
+    { name:"DISTRIBUIÇÃO DE LUCROS", desc:"Planilha de Distribuições de Lucros", url:"https://chrysx6.github.io/Distribuicao/", icon:"fa-solid fa-chart-pie", tags:["Distribuição","Lucro","planilha","Lucas","Martins"] },
     { name:"E-CAC", desc:"Centro Virtual de Atendimento da Receita Federal", url:"https://cav.receita.fazenda.gov.br/", icon:"fas fa-file-invoice-dollar", tags:["receita federal","impostos","declaracoes","fiscal","ecac"] },
     { name:"FECHAMENTO SN", desc:"Fechamento Fiscal - SN", url:"https://chrysx6.github.io/Controle-Fiscal-SN/", icon:"fa-solid fa-chart-pie", tags:["fiscal","fechamento","declaracoes"] },
     { name:"FECHAMENTO LP/LR", desc:"Fechamento Fiscal - LP/LR", url:"https://chrysx6.github.io/Controle-Fiscal/", icon:"fa-solid fa-chart-pie", tags:["fiscal","fechamento","declaracoes"] },
